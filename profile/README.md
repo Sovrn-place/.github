@@ -20,6 +20,11 @@ Every zone builds its own siloed onboarding, its own KYC, its own payment infras
 - 12 programs across 7 zones deploying in alpha
 - Cross-zone credential portability - no re-verification
 
+**Agent Protocol** ([sovrn-agent-protocol](https://github.com/Sovrn-place/sovrn-agent-protocol))
+- The first open protocol for cross-jurisdiction agent identity, credentials, and reputation
+- Agent identities, credentials, and scoped delegations issuing live
+- Apache 2.0, published, with a conformance suite and a reference MCP implementation
+
 **AI Advisor** ([live](https://ai.sovrn.place))
 - AI-powered immigration and residency advisor covering 14+ jurisdictions
 - Personalized comparison of tax, residency, banking, and lifestyle
