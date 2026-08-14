@@ -12,7 +12,7 @@ Every zone builds its own siloed onboarding, its own KYC, its own payment infras
 
 ## What we're building
 
-**Platform** ([demo](https://sovrn-demo.vercel.app)) [site](https://www.sovrn.place/)
+**Platform** ([demo](https://sovrn-demo.vercel.app)) ([site](https://www.sovrn.place/))
 - Universal ID (.si namespace) - claim once, use across every zone
 - Inline KYC - verify once, recognized everywhere
 - Residency applications with AI-assisted review and escrow payments
