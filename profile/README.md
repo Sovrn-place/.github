@@ -1,6 +1,6 @@
 # Sovrn Labs - Sovereign Technology Infrastructure
 
-[**Sovrn**](https://www.sovrn.place/) builds the Operating System that turns economic zones into digital economies - identity, residency, payments, and credentials on one platform.
+[**Sovrn**](https://www.sovrn.place/) builds the Operating System that turns economic zones into digital economies. Providing identity, onboarding, and payments for residents, businesses and agents operating across borders.
 
 
 
